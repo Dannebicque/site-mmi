@@ -8,10 +8,12 @@ Le site vitrine du **BUT Métiers du Multimédia et de l'Internet (MMI)** de l'I
 ---
 
 ### 1. Conception & Développement
+
 - **Pilotage de projet** : Département MMI — IUT de Troyes (Université de Reims Champagne-Ardenne)
 - **Architecture technique & intégration** : Équipe pédagogique
 - **Moteur de site statique** : [Hugo](https://gohugo.io/) (Open Source)
 - **Design & Styles** : Vanilla CSS responsive, système de tokens accessible (dark / light mode, conformité RGAA 4.1)
+-- **Proposition de maquettes & wireframes** : Département MMI — IUT de Troyes & [Jules Crevoisier](https://github.com/jules-crevoisier)
 
 ---
 
